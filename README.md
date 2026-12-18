@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0089D6&center=true&vCenter=true&width=750&lines=Cloud+and+Automation+Specialist;Enterprise+Azure+Landing+Zone+(CAF);AI+and+GitHub+Copilot+for+DevOps;Zero-Trust+Hub-and-Spoke+Networking;Production-Grade+Terraform+Modules" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0089D6&center=true&vCenter=true&width=750&lines=Cloud+and+Automation+Specialist Devsecops;Enterprise+Azure+Landing+Zone+(CAF);AI+and+GitHub+Copilot+for+DevOps;Zero-Trust+Hub-and-Spoke+Networking;Production-Grade+Terraform+Modules" alt="Typing SVG" />
 </p>
 
 <p align="center">
